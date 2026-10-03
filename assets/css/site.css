@@ -1,0 +1,136 @@
+/* Fonts — self-hosted latin subsets (Hanken Grotesk and Newsreader are variable fonts) */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('../fonts/hanken-grotesk-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('../fonts/newsreader-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/newsreader-italic-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/ibm-plex-mono-400-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/ibm-plex-mono-500-latin.woff2') format('woff2');
+}
+
+/* Base */
+html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+body { margin: 0; background: #FFFFFF; }
+img { max-width: 100%; }
+[id] { scroll-margin-top: 24px; }
+a { color: #4B2E22; }
+a:hover { color: #16110F; }
+::selection { background: #F6DCDA; }
+:focus-visible { outline: 3px solid #E9B8B4; outline-offset: 2px; }
+code { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+
+.skip-link {
+  position: absolute; left: 16px; top: -100px; z-index: 100;
+  padding: 10px 16px; background: #16110F; color: #FFFFFF;
+  font: 600 14px 'Hanken Grotesk', 'Helvetica Neue', sans-serif; text-decoration: none;
+}
+.skip-link:focus { top: 16px; color: #FFFFFF; }
+
+/* Navigation */
+.navlink { color: #16110F; text-decoration: none; padding: 12px 2px; border-bottom: 2px solid transparent; }
+.navlink:hover { color: #4B2E22; border-bottom-color: #E9B8B4; }
+
+/* Buttons */
+.btn-dark:hover { background: #16110F !important; color: #FFFFFF !important; }
+.btn-line:hover { background: #F6DCDA !important; }
+.btn-pink:hover { background: #FFFFFF !important; }
+.btn-ghost:hover { background: rgba(255, 255, 255, .1) !important; }
+
+/* Cards and lists */
+.card-title a:hover, .lead-title a:hover, .row-title a:hover, .more-title a:hover {
+  text-decoration: underline; text-decoration-color: #E9B8B4;
+  text-decoration-thickness: 3px; text-underline-offset: 4px;
+}
+.cover { transition: transform .4s ease; }
+.card:hover .cover, .row:hover .cover { transform: scale(1.03); }
+@media (prefers-reduced-motion: reduce) {
+  .cover { transition: none; }
+}
+
+/* Report filter (Reports page) */
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 24px 0 8px; }
+.filters-label {
+  margin-right: 8px; font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #6B5850;
+}
+.chip {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px;
+  background: #FFFFFF; color: #16110F; border: 1.5px solid #EADDD8; border-radius: 2px;
+  font: 600 14px 'Hanken Grotesk', 'Helvetica Neue', sans-serif; cursor: pointer;
+}
+.chip:hover { border-color: #4B2E22 !important; }
+.chip[aria-pressed="true"] { background: #16110F; border-color: #16110F; color: #FFFFFF; }
+.chip-count { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 400; opacity: .7; }
+.filter-status { flex-basis: 100%; margin: 4px 0 0; font-size: 14px; color: #6B5850; }
+
+/* Report pages */
+.prose p { margin: 0; }
+.prose a { text-decoration-color: #E9B8B4; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.toc a { color: #16110F; text-decoration: none; }
+.toc a:hover { color: #4B2E22; text-decoration: underline; text-decoration-color: #E9B8B4; }
+.toc a[aria-current="true"] { color: #4B2E22; font-weight: 600; box-shadow: inset 3px 0 0 #4B2E22; padding-left: 12px !important; }
+@media (min-width: 900px) {
+  .rail { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; }
+}
+
+.rtable { width: 100%; border-collapse: collapse; font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; font-size: 15px; font-variant-numeric: tabular-nums; }
+.rtable th { text-align: left; font-weight: 600; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #4B2E22; padding: 10px 12px; border-bottom: 2px solid #16110F; white-space: nowrap; }
+.rtable td { padding: 11px 12px; border-bottom: 1px solid #EADDD8; vertical-align: top; }
+.rtable td.n, .rtable th.n { text-align: right; }
+.rtable tr.hl td { background: #FBEDEC; }
+
+/* Figure zoom */
+.zoom { display: block; height: 100%; cursor: zoom-in; }
+.lightbox {
+  width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0;
+  border: 0; background: rgba(22, 17, 15, .92);
+}
+.lightbox::backdrop { background: rgba(22, 17, 15, .92); }
+.lightbox-inner { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; box-sizing: border-box; width: 100%; height: 100%; padding: 56px 16px 24px; }
+.lightbox img { display: block; max-width: 100%; max-height: calc(100% - 48px); object-fit: contain; background: #FFFFFF; cursor: zoom-out; }
+.lightbox-caption { max-width: 60em; margin: 0; color: #F6DCDA; font: 14px/1.5 'Hanken Grotesk', 'Helvetica Neue', sans-serif; text-align: center; }
+.lightbox-close {
+  position: absolute; top: 12px; right: 12px; min-width: 44px; min-height: 44px; padding: 0 14px;
+  background: transparent; color: #FFFFFF; border: 1.5px solid #F6DCDA; border-radius: 2px;
+  font: 600 14px 'Hanken Grotesk', 'Helvetica Neue', sans-serif; cursor: pointer;
+}
+.lightbox-close:hover { background: rgba(255, 255, 255, .1); }
+
+/* Print: keep the article, drop site chrome */
+@media print {
+  .skip-link, .site-strip, nav[aria-label="Primary"], .rail, #contact, footer, .filters,
+  section[aria-labelledby="more"], .btn-dark, .btn-line { display: none !important; }
+  body, html { background: #FFFFFF !important; }
+  a { color: inherit; text-decoration: none; }
+  figure, table { break-inside: avoid; }
+}

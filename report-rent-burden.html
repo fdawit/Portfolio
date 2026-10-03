@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priced Out: COVID-Era Black Rent Burden in Seattle — Filmon Dawit</title>
+<meta name="description" content="How did 2019–2023 change rent burden for Black households across Seattle census tracts, and where did rising burden overlap with a shrinking Black population?">
+<meta name="author" content="Filmon Dawit">
+<meta name="theme-color" content="#16110F">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Filmon Dawit">
+<meta property="og:title" content="Priced Out: COVID-Era Black Rent Burden in Seattle — Filmon Dawit">
+<meta property="og:description" content="How did 2019–2023 change rent burden for Black households across Seattle census tracts, and where did rising burden overlap with a shrinking Black population?">
+<meta property="og:image" content="assets/img/rent-burden-cover.webp">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div style="font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; color: #16110F; background: #FFFFFF; font-size: 16px; line-height: 1.5">
+
+<div class="site-strip" style="background: #16110F; color: #F6DCDA; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.06em">
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px clamp(16px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px">
+<span>SEATTLE, WA · OPEN TO TRANSPORTATION, PLANNING, GIS &amp; DATA ANALYST ROLES</span>
+<a href="mailto:filmontdawit@gmail.com" style="color: #F6DCDA; text-decoration: none">FILMONTDAWIT@GMAIL.COM</a>
+</div>
+</div>
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding: 18px 0 12px; border-bottom: 4px double #16110F">
+<a href="index.html" style="font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.1; letter-spacing: -0.01em; color: #16110F; text-decoration: none">Filmon Dawit</a>
+<nav aria-label="Primary" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">
+<a class="navlink" href="index.html">Home</a>
+<a class="navlink" href="reports.html" aria-current="page" style="border-bottom-color: #4B2E22">Reports</a>
+<a class="navlink" href="about.html">About</a>
+<a class="navlink" href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<header style="max-width: 880px; margin: 0 auto; padding: 56px clamp(16px, 4vw, 48px) 40px; display: flex; flex-direction: column; gap: 22px">
+<nav aria-label="Breadcrumb" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase">
+<a href="reports.html" style="color: #6B5850; text-decoration: none">Reports</a>
+<span aria-hidden="true" style="color: #B79F95">/</span>
+<span style="color: #4B2E22">Urban planning</span>
+<span aria-hidden="true" style="color: #B79F95">/</span>
+<span style="color: #4B2E22">Data analysis</span>
+</nav>
+<h1 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: clamp(2.5rem, 5.5vw, 4rem); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance">Priced Out: COVID-Era Black Rent Burden and Displacement Risk in Seattle</h1>
+<p style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.4; color: #4A3A33; text-wrap: pretty">How did 2019–2023 change rent burden for Black households across Seattle census tracts, and where did rising burden overlap with a shrinking Black population?</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; padding-top: 18px; border-top: 1px solid #16110F">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 14px; color: #4A3A33">
+<span style="font-weight: 600; color: #16110F">By Filmon Dawit</span>
+<span aria-hidden="true" style="color: #B79F95">·</span>
+<span>4 min read</span>
+<span aria-hidden="true" style="color: #B79F95">·</span>
+<span>QGIS, American Community Survey</span>
+</div>
+<a class="btn-dark" href="assets/pdf/Dawit_Black-Rent-Burden-Seattle.pdf" download="Dawit_Black-Rent-Burden-Seattle.pdf" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; background: #4B2E22; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; border-radius: 2px">
+<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13h10"></path></svg>Download PDF</a>
+</div>
+</header>
+
+<figure style="max-width: 1104px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 16 / 9; overflow: hidden; background: #F6DCDA; border: 1px solid #EFE4E0; border-radius: 2px">
+<a class="zoom" href="assets/img/rent-burden-cover.webp" aria-label="View full-size figure"><img src="assets/img/rent-burden-cover.webp" alt="Two choropleth maps of Black rent burden by Seattle census tract in 2019 and 2023; darker red tracts spread through South Seattle by 2023" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top" width="934" height="583" decoding="async"></a>
+</div>
+<figcaption style="font-size: 14px; line-height: 1.5; color: #6B5850">Black rent burden by census tract, 2019 (left) and 2023 (right). Detail of Figure 1.</figcaption>
+</figure>
+
+<section aria-labelledby="kf" style="max-width: 1104px; margin: 48px auto 0; padding: 0 clamp(16px, 4vw, 48px)">
+<div style="background: #F6DCDA; border-radius: 2px; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 24px">
+<h2 id="kf" style="margin: 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #4B2E22">The short version</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 28px 36px">
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 2px solid #16110F">
+<span style="font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 44px; line-height: 1">57 of 189</span>
+<span style="font-size: 15px; line-height: 1.45; color: #2E221D">Seattle census tracts (30.2%) where the Black share of residents fell while Black rent burden rose</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 2px solid #16110F">
+<span style="font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 44px; line-height: 1">+7.52 pts</span>
+<span style="font-size: 15px; line-height: 1.45; color: #2E221D">median increase in Black rent burden across those high-risk tracts</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 2px solid #16110F">
+<span style="font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 44px; line-height: 1">Rainier Valley</span>
+<span style="font-size: 15px; line-height: 1.45; color: #2E221D">the corridor where high-risk tracts cluster most clearly</span>
+</div>
+</div>
+</div>
+</section>
+
+<div style="max-width: 1104px; margin: 0 auto; padding: 64px clamp(16px, 4vw, 48px) 96px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
+
+<aside class="rail" style="flex: 1 1 220px; max-width: 280px; display: flex; flex-direction: column; gap: 32px; font-size: 14px">
+<nav class="toc" aria-label="In this report" style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #4B2E22">In this report</span>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1px solid #16110F">
+<li style="border-bottom: 1px solid #EADDD8"><a href="#question" style="display: block; padding: 10px 0">The question</a></li>
+<li style="border-bottom: 1px solid #EADDD8"><a href="#method" style="display: block; padding: 10px 0">Measuring rent burden</a></li>
+<li style="border-bottom: 1px solid #EADDD8"><a href="#maps" style="display: block; padding: 10px 0">The maps</a></li>
+<li style="border-bottom: 1px solid #EADDD8"><a href="#findings" style="display: block; padding: 10px 0">What changed</a></li>
+<li style="border-bottom: 1px solid #EADDD8"><a href="#conclusion" style="display: block; padding: 10px 0">Conclusion</a></li>
+</ol>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #4B2E22">Data</span>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; color: #4A3A33">
+<li>ACS Demographic and Housing Estimates (DP05), 2019 and 2023</li>
+<li>ACS Median Gross Rent, 2019 and 2023</li>
+<li>ACS Median Household Income, Black householders, 2019 and 2023</li>
+<li>Seattle GeoData neighborhoods</li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #4B2E22">Methods</span>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; color: #4A3A33">
+<li>Join by location (study area)</li>
+<li>Calculated rent-burden measure</li>
+<li>Change over time, 2019–2023</li>
+<li>Select by expression (high-risk tracts)</li>
+</ul>
+</div>
+</aside>
+
+<article class="prose" style="flex: 999 1 560px; min-width: 0; max-width: 700px; display: flex; flex-direction: column; gap: 24px; font-family: 'Newsreader', Georgia, serif; font-size: 20px; line-height: 1.7; color: #1F1714">
+
+<h2 id="question" style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; letter-spacing: -0.01em">The question</h2>
+<p>For this project I focused on one specific piece of Seattle’s gentrification story: how did COVID-era changes from 2019 to 2023 affect rent burden for Black households across Seattle census tracts, and where did increases in burden overlap with a decline in the Black share of the population?</p>
+<p>Seattle is often described as one of the fastest-gentrifying cities in the U.S., and Black residents have been at the center of that story for generations. COVID added new pressure. My goal was to use census data to see how that pressure shows up geographically for Black renters.</p>
+
+<h2 id="method" style="margin: 24px 0 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; letter-spacing: -0.01em">Measuring rent burden</h2>
+<p>All data except the neighborhood boundaries came from the American Community Survey: 2019 and 2023 Demographic and Housing Estimates, Median Gross Rent, and Median Household Income for Black or African American householders. To define the study area, I started from a King County census tract layer and used a join by location in QGIS to keep only tracts that intersect Seattle’s neighborhoods.</p>
+<p>After joining each year’s rent and income tables, I built a Black rent-burden measure for every tract and year: the share of income a typical Black household would need to devote to rent each month.</p>
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 24px 28px; background: #FAF5F3; border-top: 2px solid #4B2E22; font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; font-size: 16px; line-height: 1.6; color: #2E221D">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #4B2E22">The measures</span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-weight: 600">Black rent burden (%)</span>
+<code style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #4B2E22; overflow-wrap: anywhere">median monthly gross rent ÷ (median Black household income ÷ 12) × 100</code>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-weight: 600">Black share of population (%)</span>
+<code style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #4B2E22; overflow-wrap: anywhere">Black population ÷ total population × 100</code>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-weight: 600">Change, 2019–2023</span>
+<code style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #4B2E22; overflow-wrap: anywhere">value in 2023 − value in 2019</code>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-weight: 600">High-risk tract</span>
+<code style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #4B2E22; overflow-wrap: anywhere">change in Black share &lt; 0  AND  change in Black rent burden &gt; 0</code>
+</div>
+</div>
+
+<p>For the change-in-share measure, negative values mean the Black share fell and positive values mean it rose. I calculated the change in Black rent burden the same way, then used select by expression to pull out the tracts where the Black share decreased <em>and</em> Black rent burden increased.</p>
+
+<h2 id="maps" style="margin: 24px 0 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; letter-spacing: -0.01em">The maps</h2>
+<p>I kept the symbology simple. The 2019 and 2023 rent-burden maps share the same sequential classes (0–20%, 20–30%, 30–40%, 40–50%, 50%+) so they can be compared directly. The change-in-share map uses a diverging scheme: red where the Black share fell, blue where it rose. The high-risk map is binary, highlighting only the tracts that meet both conditions.</p>
+
+<figure style="margin: 8px 0; display: flex; flex-direction: column; gap: 10px">
+<a class="zoom" href="assets/img/rent-burden-four-panel.webp" aria-label="View full-size figure"><img src="assets/img/rent-burden-four-panel.webp" alt="Four-panel map layout of Seattle census tracts: Black rent burden in 2019 and 2023, change in Black share of the population, and high-risk tracts where Black share fell and rent burden rose" style="display: block; width: 100%; height: auto; border: 1px solid #EFE4E0" width="934" height="1246" decoding="async" loading="lazy"></a>
+<figcaption style="font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; font-size: 14px; line-height: 1.5; color: #6B5850"><strong style="color: #16110F; font-weight: 600">Figure 1.</strong> COVID-era shifts in Black rent burden and displacement risk across Seattle census tracts, 2019–2023. Top: Black rent burden in 2019 and 2023. Bottom: change in the Black share of the population, and high-risk tracts where the Black share fell and rent burden rose.</figcaption>
+</figure>
+
+<h2 id="findings" style="margin: 24px 0 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; letter-spacing: -0.01em">What changed</h2>
+<p><strong style="font-weight: 600">Black renters were already heavily burdened before COVID.</strong> In 2019, most Seattle tracts fall between 20% and 40% burden, with the highest burdens clustered in South Seattle, especially Rainier Valley, Beacon Hill, Rainier Beach and parts of the Central District.</p>
+<p><strong style="font-weight: 600">By 2023, the picture is clearly worse.</strong> A thickening band of high burden runs through South Seattle, with more tracts moving into the 40–50%+ categories, and that high-burden geography begins to inch further south and west. A few tracts in North Seattle show a similar pattern.</p>
+<p><strong style="font-weight: 600">The Black share of the population fell in the same places.</strong> The darkest red tracts on the change map, the sharpest losses, concentrate in the Central District and several parts of South Seattle. Blue tracts may show neighborhoods where Black residents are becoming more concentrated. Historically Black areas are seeing a declining Black presence at the same time rent burden is rising.</p>
+<p><strong style="font-weight: 600">The high-risk map distills the argument.</strong> The tracts that saw both rising Black rent burden and a falling Black share cluster in South Seattle, again along the Rainier Valley corridor. These are places where Black residents are increasingly hard-pressed to afford rent and less represented in the population over time.</p>
+
+<blockquote style="margin: 24px 0; padding: 0; display: flex; flex-direction: column; border-top: 3px solid #16110F; border-bottom: 1px solid #16110F">
+<p style="margin: 20px 0; font-family: 'Newsreader', Georgia, serif; font-style: italic; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.25; color: #4B2E22; text-wrap: balance">COVID-era conditions did not create gentrification in Seattle, but they seem to have intensified rent burden for Black renters.</p>
+</blockquote>
+
+<h2 id="conclusion" style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.2; letter-spacing: -0.01em">Conclusion</h2>
+<p>Together, these maps tell a consistent story. COVID-era conditions did not create gentrification in Seattle, but they appear to have intensified rent burden for Black renters across the city, especially in neighborhoods that were already under pressure before the pandemic.</p>
+
+<h2 style="margin: 24px 0 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1.2">Sources</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif; font-size: 15px; line-height: 1.55; color: #4A3A33">
+<li>U.S. Census Bureau. ACS Demographic and Housing Estimates, Table DP05. American Community Survey, 2019 and 2023.</li>
+<li>U.S. Census Bureau. Median Gross Rent (Dollars), Table B25064. American Community Survey, 2019 and 2023.</li>
+<li>U.S. Census Bureau. Median Household Income in the Past 12 Months (Black or African American Householder), Table B19013B. American Community Survey, 2019 and 2023.</li>
+<li>City of Seattle. Neighborhood boundaries. Seattle GeoData.</li>
+</ul>
+
+</article>
+</div>
+
+<section aria-labelledby="more" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px) 96px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 24px; padding-top: 20px; border-top: 3px solid #16110F; margin-bottom: 32px">
+<h2 id="more" style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 32px">More reports</h2>
+<a href="reports.html" style="font-weight: 600; font-size: 15px; text-decoration: none">All reports →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px">
+<article style="display: flex; flex-direction: column; gap: 12px">
+<a href="report-transit-access.html" tabindex="-1" aria-hidden="true"><img src="assets/img/transit-access-cover.webp" alt="" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid #EFE4E0; border-radius: 2px" width="1200" height="750" decoding="async" loading="lazy"></a>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4B2E22">Transportation</span>
+<h3 class="more-title" style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 24px; line-height: 1.2"><a href="report-transit-access.html" style="color: #16110F; text-decoration: none">Affordable Housing and Access to Opportunity in Seattle</a></h3>
+</article>
+<article style="display: flex; flex-direction: column; gap: 12px">
+<a href="report-housing-growth.html" tabindex="-1" aria-hidden="true"><img src="assets/img/housing-growth-cover.webp" alt="" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid #EFE4E0; border-radius: 2px" width="1200" height="749" decoding="async" loading="lazy"></a>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4B2E22">Urban planning</span>
+<h3 class="more-title" style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 24px; line-height: 1.2"><a href="report-housing-growth.html" style="color: #16110F; text-decoration: none">Where Housing Growth Actually Concentrates</a></h3>
+</article>
+<article style="display: flex; flex-direction: column; gap: 12px">
+<a href="report-foreign-born.html" tabindex="-1" aria-hidden="true"><img src="assets/img/foreign-born-cover.webp" alt="" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid #EFE4E0; border-radius: 2px" width="1200" height="750" decoding="async" loading="lazy"></a>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4B2E22">GIS</span>
+<h3 class="more-title" style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: 24px; line-height: 1.2"><a href="report-foreign-born.html" style="color: #16110F; text-decoration: none">Spatial Clusters of Foreign-Born Residents in King County</a></h3>
+</article>
+</div>
+</section>
+</main>
+
+<section id="contact" style="background: #4B2E22; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px clamp(16px, 4vw, 48px); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px 56px">
+<div style="display: flex; flex-direction: column; gap: 14px; flex: 1 1 480px; min-width: 0">
+<h2 style="margin: 0; font-family: 'Newsreader', Georgia, serif; font-weight: 500; font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance">Want to talk through this analysis?</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #F6DCDA; max-width: 32em">I’m glad to walk through the method, the maps or the findings in more depth.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn-pink" href="mailto:filmontdawit@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px; background: #F6DCDA; color: #16110F; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 2px">
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 3.5h12v9H2z M2 4l6 5 6-5"></path></svg>Email me</a>
+<a class="btn-ghost" href="https://www.linkedin.com/in/filmondawit" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: transparent; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; border: 1.5px solid #F6DCDA; border-radius: 2px">LinkedIn</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #16110F; color: #F6DCDA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px clamp(16px, 4vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
+<a href="index.html" style="font-family: 'Newsreader', Georgia, serif; font-size: 24px; color: #FFFFFF; text-decoration: none">Filmon Dawit</a>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; font-weight: 500">
+<a href="reports.html" style="color: #F6DCDA; text-decoration: none; padding: 10px 0">Reports</a>
+<a href="about.html" style="color: #F6DCDA; text-decoration: none; padding: 10px 0">About</a>
+<a href="assets/pdf/Filmon-Dawit-Resume.pdf" download="Filmon-Dawit-Resume.pdf" style="color: #F6DCDA; text-decoration: none; padding: 10px 0">Résumé</a>
+<a href="#contact" style="color: #F6DCDA; text-decoration: none; padding: 10px 0">Contact</a>
+</nav>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; color: #CDB8B2; flex-basis: 100%">© 2026 Filmon Dawit · Seattle, WA · Reports, maps and analysis are my own work unless noted.</span>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
