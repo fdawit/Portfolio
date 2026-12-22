@@ -31,9 +31,9 @@ assets/
 
 Without JavaScript, every page still works: all reports are listed, and figure images open as plain links.
 
-### PDFs to add
+### PDFs
 
-The pages link to these files, but they were not part of the design export. Drop them into `assets/pdf/` with exactly these names:
+The pages link to these files in `assets/pdf/`. To update one, replace the file and keep exactly the same name:
 
 - `Filmon-Dawit-Resume.pdf`
 - `Dawit_Affordable-Housing-Transit-Access.pdf`
